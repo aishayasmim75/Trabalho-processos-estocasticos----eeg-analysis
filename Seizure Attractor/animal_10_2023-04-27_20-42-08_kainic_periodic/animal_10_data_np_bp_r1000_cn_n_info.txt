@@ -1,0 +1,36 @@
+Animal: animal_10
+Electrode array: array_10
+Normalized: zscore by baseline from -298.592s to 0.408s
+Downsampled to: From 2000.0hz to 1000hz
+Bandpass: 1 - 300
+Notchpass: [60, 120, 180]
+Noise removed: Artifacts removed manually
+Channels removed: ['none_4', 'none_3', 'none_2', 'none_1', 'ca3_r_2', 'ca3_l_1', 'amy_r_1', 'amy_l_2', 'ca1_l_1', 'ca1_r_2']
+----------------------------------------
+Baseline protocol data
+Folders: ['animal_10_2023-04-27_20-00-40_kainic_baseline']
+Videos: ['animal_10_2023-04-27_20-00-40_kainic_baseline.mp4']
+Videos timestamp: ['00:00:00']
+Headstage position: ['1-16 cable backward']
+Headstage channels: [13 11 12 10 14  9 15  8  7  6  5  4  3  2  1  0]
+Channel area: ['ca1_l_2', 'ca1_r_1', 'amy_l_1', 'amy_r_2', 'ca3_l_2', 'ca3_r_1']
+----------------------------------------
+Characteristics of saved data
+Data file: /H:/thiago_ka_est_protocol/periodic_stimulation/Animal 10/animal_10_np_bp_r1000_cn_n.pkl
+Data shape: (6, 1408)
+Events shape: ()
+Sample numbers shape: (1408,)
+----------------------------------------
+Periodic protocol data
+Folders: ['animal_10_2023-04-27_20-42-08_kainic_periodic']
+Videos: ['animal_10_2023-04-27_20-42-08_kainic_periodic.mp4']
+Videos timestamp: ['00:00:00']
+Headstage position: ['1-16 cable backward']
+Headstage channels: [13 11 12 10 14  9 15  8  7  6  5  4  3  2  1  0]
+Channel area: ['ca1_l_2', 'ca1_r_1', 'amy_l_1', 'amy_r_2', 'ca3_l_2', 'ca3_r_1']
+----------------------------------------
+Characteristics of saved data
+Data file: /H:/thiago_ka_est_protocol/periodic_stimulation/Animal 10/animal_10_np_bp_r1000_cn_n.pkl
+Data shape: (6, 1200000)
+Events shape: ()
+Sample numbers shape: (1200000,)

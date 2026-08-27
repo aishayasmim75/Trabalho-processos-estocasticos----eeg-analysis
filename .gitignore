@@ -1,0 +1,7 @@
+*.dat
+*.npy
+*.mat
+*.edf
+*.pdf
+*.npz
+data/

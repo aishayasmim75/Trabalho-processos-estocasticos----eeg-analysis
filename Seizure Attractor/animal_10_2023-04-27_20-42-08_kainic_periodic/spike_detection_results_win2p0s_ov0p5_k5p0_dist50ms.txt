@@ -1,0 +1,33 @@
+=========================================================
+       RELATÓRIO DE DETECÇÃO DE PICOS (MAD LOCAL)        
+=========================================================
+Data e Hora da Análise : 2026-08-25 19:24:12
+Arquivo de Origem      : preprocessed_allch_data.npz
+Frequência do Sinal    : 1000.0 Hz
+Duração Total          : 7802.62 s (130.04 min)
+Canais Analisados      : 16
+
+--- PARÂMETROS DO SLIDING WINDOW ---
+Janela Temporal (window_sec) : 2.0 s
+Sobreposição (overlap_ratio) : 50%
+Limiar Robusto (threshold_k) : 5.0 * sigma_MAD
+Período Refratário (dist_ms) : 50 ms
+
+--- RESULTADOS POR CANAL ---
+[Descartado (Ch 0)] Total de Picos:    586 | Taxa Média:   0.08 picos/s
+[Descartado (Ch 1)] Total de Picos:    724 | Taxa Média:   0.09 picos/s
+[Descartado (Ch 2)] Total de Picos:    690 | Taxa Média:   0.09 picos/s
+[Descartado (Ch 3)] Total de Picos:    849 | Taxa Média:   0.11 picos/s
+[Descartado (Ch 4)] Total de Picos:    917 | Taxa Média:   0.12 picos/s
+[Descartado (Ch 5)] Total de Picos:   1018 | Taxa Média:   0.13 picos/s
+[Descartado (Ch 6)] Total de Picos:    530 | Taxa Média:   0.07 picos/s
+[Descartado (Ch 7)] Total de Picos:    221 | Taxa Média:   0.03 picos/s
+[Descartado (Ch 8)] Total de Picos:    403 | Taxa Média:   0.05 picos/s
+[    ca3_r_1     ] Total de Picos:     44 | Taxa Média:   0.01 picos/s
+[    amy_r_2     ] Total de Picos:    191 | Taxa Média:   0.02 picos/s
+[    ca1_r_1     ] Total de Picos:     67 | Taxa Média:   0.01 picos/s
+[    amy_l_1     ] Total de Picos:    105 | Taxa Média:   0.01 picos/s
+[    ca1_l_2     ] Total de Picos:     67 | Taxa Média:   0.01 picos/s
+[    ca3_l_2     ] Total de Picos:      0 | Taxa Média:   0.00 picos/s
+[Descartado (Ch 15)] Total de Picos:    249 | Taxa Média:   0.03 picos/s
+=========================================================
