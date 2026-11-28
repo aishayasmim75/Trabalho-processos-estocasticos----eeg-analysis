@@ -1,0 +1,4 @@
+i) ADF rejeita H_0 e KPSS não rejeita H_0 = estacionario conclusivo; 
+ii) ADF  não rejeita H_0 e KPSS rejeita H_0 = não-estacionário conclusivo; 
+iii) ADF  rejeita H_0 e KPSS rejeita H_0 = caso limítrofe/ tendencia estocastica (sinais com alta persistência/''memória longa''); 
+iv) ADF não rejeita H_0 e KPSS não rejeita _0 = amostra insuficiente (o teste não é eficiente para o tamanho de janela escolhido)
