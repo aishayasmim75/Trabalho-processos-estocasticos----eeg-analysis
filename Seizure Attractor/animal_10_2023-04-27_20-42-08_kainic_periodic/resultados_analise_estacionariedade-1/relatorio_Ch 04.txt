@@ -1,0 +1,81 @@
+RELATORIO DE ESTACIONARIEDADE E DETECCAO - CANAL Ch 04
+==================================================
+Taxa de Amostragem (fs): 1000.0 Hz
+Filtro de Artefato Aplicado: Ignorado o intervalo [725.0s - 740.0s]
+Limiar Robusto (MAD): 2.5400
+Periodos de Crise Detectados: 195.0s-196.2s, 533.7s-539.1s, 896.2s-897.6s, 1158.8s-1160.2s, 1256.2s-1258.6s, 1590.2s-1595.6s, 1875.6s-1877.3s, 1944.1s-1947.4s, 1960.7s-1961.8s, 2099.1s-2118.0s, 2159.5s-2163.5s, 2368.9s-2370.6s, 2398.3s-2400.2s, 2408.2s-2409.4s, 2666.1s-2667.5s, 2677.2s-2684.8s, 2745.5s-2748.4s
+
+Resultados dos Testes Formais (Trecho Basal 30s):
+ - ADF Stat: -21.2911 | p-value: 0.0000e+00 -> Estacionario? True
+ - KPSS Stat: 0.0048 | p-value: 0.1000 -> Estacionario? True
+
+Analise por Crise (Janelas truncadas + Levene vs basal limpo):
+   Crise              Periodo Inicio_s   Fim_s   Var ADF_p KPSS_p Levene_p                                  WSS
+Crise_01            Pre-Ictal   193.75  194.98 2.356 0.006  0.100      Ref               WSS Estacionario (Ref)
+Crise_01                Ictal   194.98  196.20 2.497 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_01            Pos-Ictal   196.20  197.43 2.334 0.000  0.100    0.084                     WSS Estacionario
+Crise_01 Transicao(Pre+Ictal)   193.75  196.20 2.433 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_02            Pre-Ictal   528.39  533.75 1.093 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_02                Ictal   533.75  539.10 2.251 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_02            Pos-Ictal   539.10  544.46 2.036 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_02 Transicao(Pre+Ictal)   528.39  539.10 1.700 0.000  0.010    0.000                 Nao-Estacionario WSS
+Crise_03            Pre-Ictal   894.88  896.22 1.941 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_03                Ictal   896.22  897.57 2.477 0.000  0.100    0.001               Quebra WSS (Variancia)
+Crise_03            Pos-Ictal   897.57  898.91 2.080 0.000  0.100    0.115                     WSS Estacionario
+Crise_03 Transicao(Pre+Ictal)   894.88  897.57 2.226 0.000  0.100    0.043               Quebra WSS (Variancia)
+Crise_04            Pre-Ictal  1157.52 1158.84 0.752 0.036  0.011      Ref Caso limitrofe / memoria longa (Ref)
+Crise_04                Ictal  1158.84 1160.17 3.910 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_04            Pos-Ictal  1160.17 1161.50 1.407 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_04 Transicao(Pre+Ictal)  1157.52 1160.17 2.333 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_05            Pre-Ictal  1253.70 1256.15 1.777 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_05                Ictal  1256.15 1258.60 3.193 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_05            Pos-Ictal  1258.60 1261.05 2.082 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_05 Transicao(Pre+Ictal)  1253.70 1258.60 2.505 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_06            Pre-Ictal  1584.86 1590.23 1.810 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_06                Ictal  1590.23 1595.60 2.552 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_06            Pos-Ictal  1595.60 1600.97 1.428 0.000  0.059    0.000               Quebra WSS (Variancia)
+Crise_06 Transicao(Pre+Ictal)  1584.86 1595.60 2.189 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_07            Pre-Ictal  1873.79 1875.56 1.741 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_07                Ictal  1875.56 1877.34 2.687 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_07            Pos-Ictal  1877.34 1879.11 2.106 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_07 Transicao(Pre+Ictal)  1873.79 1877.34 2.227 0.000  0.100    0.002               Quebra WSS (Variancia)
+Crise_08            Pre-Ictal  1940.73 1944.08 1.746 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_08                Ictal  1944.08 1947.43 2.961 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_08            Pos-Ictal  1947.43 1950.79 1.150 0.000  0.100    0.596                     WSS Estacionario
+Crise_08 Transicao(Pre+Ictal)  1940.73 1947.43 2.362 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_09            Pre-Ictal  1959.62 1960.72 1.409 0.025  0.021      Ref Caso limitrofe / memoria longa (Ref)
+Crise_09                Ictal  1960.72 1961.83 3.123 0.004  0.100    0.000               Quebra WSS (Variancia)
+Crise_09            Pos-Ictal  1961.83 1962.93 1.855 0.025  0.100    0.000               Quebra WSS (Variancia)
+Crise_09 Transicao(Pre+Ictal)  1959.62 1961.83 2.425 0.003  0.010    0.000                 Nao-Estacionario WSS
+Crise_10            Pre-Ictal  2080.11 2099.07 1.319 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_10                Ictal  2099.07 2118.03 2.488 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_10            Pos-Ictal  2118.03 2136.99 1.655 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_10 Transicao(Pre+Ictal)  2080.11 2118.03 1.904 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_11            Pre-Ictal  2155.54 2159.53 1.804 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_11                Ictal  2159.53 2163.53 3.122 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_11            Pos-Ictal  2163.53 2167.52 1.344 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_11 Transicao(Pre+Ictal)  2155.54 2163.53 2.465 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_12            Pre-Ictal  2367.09 2368.86 2.373 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_12                Ictal  2368.86 2370.62 2.446 0.000  0.100    0.646                     WSS Estacionario
+Crise_12            Pos-Ictal  2370.62 2372.38 2.236 0.000  0.100    0.190                     WSS Estacionario
+Crise_12 Transicao(Pre+Ictal)  2367.09 2370.62 2.413 0.000  0.100    0.444                     WSS Estacionario
+Crise_13            Pre-Ictal  2396.46 2398.32 1.893 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_13                Ictal  2398.32 2400.18 2.421 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_13            Pos-Ictal  2400.18 2402.03 1.954 0.000  0.043    0.003                 Nao-Estacionario WSS
+Crise_13 Transicao(Pre+Ictal)  2396.46 2400.18 2.160 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_14            Pre-Ictal  2406.99 2408.20 1.719 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_14                Ictal  2408.20 2409.41 2.957 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_14            Pos-Ictal  2409.41 2410.63 1.474 0.000  0.100    0.617                     WSS Estacionario
+Crise_14 Transicao(Pre+Ictal)  2406.99 2409.41 2.342 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_15            Pre-Ictal  2664.60 2666.05 1.159 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_15                Ictal  2666.05 2667.51 3.055 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_15            Pos-Ictal  2667.51 2668.96 2.311 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_15 Transicao(Pre+Ictal)  2664.60 2667.51 2.111 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_16            Pre-Ictal  2669.54 2677.17 1.845 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_16                Ictal  2677.17 2684.80 2.860 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_16            Pos-Ictal  2684.80 2692.42 0.664 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_16 Transicao(Pre+Ictal)  2669.54 2684.80 2.354 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_17            Pre-Ictal  2742.51 2745.45 2.067 0.000  0.100      Ref               WSS Estacionario (Ref)
+Crise_17                Ictal  2745.45 2748.40 2.473 0.000  0.100    0.000               Quebra WSS (Variancia)
+Crise_17            Pos-Ictal  2748.40 2751.35 1.911 0.000  0.100    0.211                     WSS Estacionario
+Crise_17 Transicao(Pre+Ictal)  2742.51 2748.40 2.273 0.000  0.100    0.000               Quebra WSS (Variancia)

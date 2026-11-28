@@ -1,0 +1,22 @@
+RELATORIO CONSOLIDADO DE ESTACIONARIEDADE E CRISE - TODOS OS CANAIS
+======================================================================
+
+Channel  ADF_Stationary  KPSS_Stationary                                                                                                                                                                                       Seizure_Times
+  Ch 00            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 01            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 02            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 03            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 04            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 05            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 06            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 07            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 08            True            False                                                                                       169.9s-172.5s, 218.4s-219.9s, 441.8s-443.8s, 542.9s-546.4s, 1534.7s-1536.2s, 1538.3s-1538.6s, 2755.6s-2757.5s
+  Ch 09            True             True                                                                                                                                    153.3s-155.7s, 1587.4s-1588.0s, 2673.7s-2673.7s, 2719.0s-2719.1s
+  Ch 10            True             True                                                                                                                                                       198.3s-198.7s, 587.6s-589.5s, 1232.1s-1233.8s
+  Ch 11            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 12            True             True                                                                                                                                                                                     1334.4s-1335.2s
+  Ch 13            True             True                                                                                                                                                                                   Nenhuma detectada
+  Ch 14            True             True 601.3s-601.8s, 609.2s-617.0s, 621.2s-621.6s, 624.0s-625.8s, 637.0s-641.8s, 646.8s-653.4s, 658.4s-668.3s, 671.6s-671.8s, 674.6s-682.1s, 684.5s-696.8s, 698.9s-700.7s, 704.2s-720.3s, 1330.4s-1332.4s
+  Ch 15            True            False                                                                                 159.2s-163.7s, 1169.8s-1170.0s, 1921.8s-1921.9s, 2755.6s-2757.7s, 2796.7s-2797.4s, 2942.0s-2943.9s, 2946.9s-2947.5s
+
+======================================================================

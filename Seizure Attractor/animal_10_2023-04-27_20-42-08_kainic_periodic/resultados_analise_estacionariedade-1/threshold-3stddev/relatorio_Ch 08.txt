@@ -1,0 +1,9 @@
+RELATORIO DE ESTACIONARIEDADE E DETECCAO - CANAL Ch 08
+==================================================
+Taxa de Amostragem (fs): 1000.0 Hz
+Filtro de Artefato Aplicado: Ignorado o intervalo [725.0s - 740.0s]
+Periodos de Crise Detectados: 160.5s-160.6s, 164.4s-164.5s, 168.2s-173.7s, 177.9s-185.5s, 207.9s-209.2s, 218.3s-220.3s, 441.8s-444.6s, 534.1s-534.3s, 537.1s-548.0s, 579.8s-581.3s, 901.1s-906.2s, 942.3s-943.0s, 1255.9s-1256.7s, 1266.3s-1268.2s, 1534.6s-1539.1s, 1590.7s-1591.5s, 1595.5s-1595.5s, 1869.3s-1869.4s, 1875.5s-1890.0s, 1941.5s-1942.7s, 1946.8s-1946.9s, 1957.7s-1958.6s, 1975.5s-1976.7s, 2116.1s-2116.3s, 2160.3s-2165.1s, 2167.9s-2173.6s, 2292.6s-2293.2s, 2391.6s-2392.0s, 2614.3s-2615.2s, 2621.5s-2623.6s, 2666.7s-2667.3s, 2673.5s-2673.7s, 2677.8s-2678.9s, 2683.1s-2686.7s, 2747.3s-2748.9s, 2755.0s-2757.6s, 2765.1s-2766.2s, 3507.2s-3508.8s
+
+Resultados dos Testes Formais (Trecho Basal 30s):
+ - ADF Stat: -16.5445 | p-value: 1.9702e-29 -> Estacionario? True
+ - KPSS Stat: 0.5104 | p-value: 0.0393 -> Estacionario? False

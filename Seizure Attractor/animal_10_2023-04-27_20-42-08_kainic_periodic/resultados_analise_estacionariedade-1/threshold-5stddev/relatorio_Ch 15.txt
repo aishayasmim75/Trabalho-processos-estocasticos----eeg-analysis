@@ -1,0 +1,9 @@
+RELATORIO DE ESTACIONARIEDADE E DETECCAO - CANAL Ch 15
+==================================================
+Taxa de Amostragem (fs): 1000.0 Hz
+Filtro de Artefato Aplicado: Ignorado o intervalo [725.0s - 740.0s]
+Periodos de Crise Detectados: 159.2s-163.7s, 1169.8s-1170.0s, 1921.8s-1921.9s, 2755.6s-2757.7s, 2796.7s-2797.4s, 2942.0s-2943.9s, 2946.9s-2947.5s
+
+Resultados dos Testes Formais (Trecho Basal 30s):
+ - ADF Stat: -13.5823 | p-value: 2.1124e-25 -> Estacionario? True
+ - KPSS Stat: 0.6625 | p-value: 0.0170 -> Estacionario? False
