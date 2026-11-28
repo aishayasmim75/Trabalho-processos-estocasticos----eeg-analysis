@@ -1,0 +1,44 @@
+animal_10_2023-04-27_20-42-08_kainic_periodic/
+├── resultados_analise_estacionariedade-1/     ← stationarity1-v2.py
+│   ├── relatorio_<canal>.txt                   ← relatório por canal (ADF/KPSS 30s + crises + Levene)
+│   ├── grafico_estacionariedade_<canal>.png    ← 3 painéis: sinal Z-score, média móvel (2s), variância móvel (2s) + limiar MAD
+│   └── relatorio_geral_consolidado.txt         ← resumo tabular consolidado de todos os canais
+│
+└── relatorios_comparativos_crises/
+    ├── comparativo_crises_geral.txt            ← stationarity2-v2.py (tabela completa de testes por crise e período)
+    ├── tabela_consolidada_wss.csv              ← stationarity_analysis_tables.py (base tabular estruturada para os demais scripts)
+    ├── resumo_interpretativo_wss.txt           ← stationarity_analysis_tables.py (panorama, taxas por canal e diagnóstico físico)
+    │
+    ├── graficos_estacionariedade/              ← variance_analysis_pre-ictal-pos.py
+    │   └── 01_evolucao_variancia_por_canal/
+    │       └── evolucao_variancia_<canal>.png  ← trajetória da variância (Pre → Ictal → Pos) por crise + mediana do canal
+    │
+    ├── graf_wss/
+    │   ├── analise_complementar/               ← stationarity_analysis_graphs.py
+    │   │   ├── 01a_heatmap_periodo_vs_wss.png    ← distribuição percentual das classificações WSS por fase
+    │   │   ├── 01b_heatmap_canal_vs_crise_ictal.png ← matriz categórica Canal × Crise no período Ictal
+    │   │   ├── 02_ganho_relativo_variancia_log.png ← boxplots + pontos em escala log (Var_Ictal/Var_Pre e Var_Pos/Var_Pre)
+    │   │   ├── 03_duracao_vs_ganho_variancia_wss.png ← dispersão log-log de duração ictal vs. ganho de variância por status WSS
+    │   │   └── 04_gantt_temporal_crises_wss.png ← linha do tempo (raster/Gantt) das crises por canal colorida por WSS
+    │   ├── sim_2_1/                            ← simultaneous-crisis.py
+    │   │   └── crises_simultaneas.png          ← mapa temporal de crises coincidentes (≥ 2 canais) e janelas de coincidência
+    │   └── sim_2_2/                            ← simultaneous-crisis.py
+    │       └── sim_<idx>_<tempo_s>s.png        ← 1 PNG por grupo simultâneo: variância bruta e relativa (× Pre-Ictal)
+    │
+    ├── analise_acf/                            ← acf_analysis_vf_2.py
+    │   ├── 01_stat/
+    │   │   └── acf_estacionario_<canal>.png    ← 1 PNG por canal: ACF em trechos Pre-Ictal WSS Estacionários + mediana + ±1.96/√N
+    │   ├── 02_basal_vs_ictal/
+    │   │   └── acf_basal_vs_ictal_<canal>.png  ← 1 PNG por canal: ACF mediana + IQR (25–75%) e |ACF| mediana (Pre-Ictal vs. Ictal)
+    │   └── 03_ritmo_memoria/
+    │       ├── metricas_acf_por_canal.csv      ← tabela consolidada de persistência (AUC |ACF|), Tau02 e 1º pico por canal
+    │       └── persistencia_acf_por_canal.png  ← gráfico de barras cross-canal (AUC_abs_Basal vs. AUC_abs_Ictal)
+    │
+    └── analise_espectral_psd/                  ← psd_analysis-vf.py
+        ├── 01_psd_basal_vs_ictal/
+        │   └── psd_<canal>.png                 ← 1 PNG por canal: PSD mediana (log) em Basal, Ictal e Pós-Ictal com bandas sombreadas
+        ├── 02_deslocamento_bandas/
+        │   └── deslocamento_bandas_<canal>.png ← 1 PNG por canal: potência relativa (% em [1.0, 80.0] Hz) e ganho absoluto (log)
+        ├── resumo_potencia_bandas_psd.csv        ← tabela consolidada por canal e banda (potências relativas, Delta_Rel_pp e ganho)
+        ├── deslocamento_bandas_por_canal.csv     ← tabela com potências relativas (Basal, Ictal, Pós-Ictal) e ganho Ictal/Basal
+        └── mapa_deslocamento_bandas_todos_canais.png ← heatmap cross-canal da variação de potência relativa (Ictal − Basal, pp)
